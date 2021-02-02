@@ -1,1 +1,1 @@
-Welcome to the ArqApps wiki!
+Wiki para el Sistema de inventario DIBRIX
